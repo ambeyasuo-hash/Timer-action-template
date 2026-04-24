@@ -1,0 +1,2 @@
+# Timeraction-template
+フリープランでのDB維持のための定期シグナル送信装置
